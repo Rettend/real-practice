@@ -19,6 +19,8 @@
     <Row Tag="LOC_PRACTICE_SIZE" Language="en_US"><Text>Lobby size</Text></Row>
     <Row Tag="LOC_PRACTICE_SIZE_DESC" Language="en_US"><Text>Choose which multiplayer games set the pace for wonder races. Auto uses the largest team, or 1v1 in a free-for-all.</Text></Row>
     <Row Tag="LOC_PRACTICE_AUTO" Language="en_US"><Text>Auto</Text></Row>
+    <Row Tag="LOC_PRACTICE_PEOPLE" Language="en_US"><Text>Great Person races</Text></Row>
+    <Row Tag="LOC_PRACTICE_PEOPLE_DESC" Language="en_US"><Text>Help opponents earn Great Person points and compete for selected recruits with simulated district projects. Online speed only.</Text></Row>
     <Row Tag="LOC_PRACTICE_ENVOYS" Language="en_US"><Text>Envoy competition</Text></Row>
     <Row Tag="LOC_PRACTICE_FOCUSED" Language="en_US"><Text>Focused</Text></Row>
     <Row Tag="LOC_PRACTICE_ENVOYS_DESC" Language="en_US"><Text>Help opposing AI teams challenge cheap suzerainties and defend their own. Their ordinary envoys count toward the target. Online speed only.</Text></Row>

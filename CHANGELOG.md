@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added Great Person races for AI opponents at Online speed.
 - Opposing teams now count their own envoys toward a changing target and can challenge your first city-state.
 
 ## Version 2

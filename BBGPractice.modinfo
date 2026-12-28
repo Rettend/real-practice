@@ -3,7 +3,7 @@
   <Properties>
     <Name>BBG Practice</Name>
     <Teaser>Practice multiplayer era timing and wonder races against AI opponents.</Teaser>
-    <Description>Choose how quickly eras pass, when AI cities compete for wonders and how far AI teammates expand. On Online speed, you can also adjust culture, trade and envoy competition. Open Advanced Options to change the settings.</Description>
+    <Description>Choose how quickly eras pass, when AI cities compete for wonders and how far AI teammates expand. On Online speed, you can also adjust culture, trade, envoy competition and Great Person races. Open Advanced Options to change the settings.</Description>
     <Authors>Rettend</Authors>
     <CompatibleVersions>2.0</CompatibleVersions>
   </Properties>
@@ -54,6 +54,13 @@
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>PRACTICE_ENVOYS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="BBGPractice_GreatPeople">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>PRACTICE_PEOPLE</ConfigurationId>
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
@@ -120,6 +127,9 @@
     <AddGameplayScripts id="BBGPractice_Competition" criteria="BBGPractice_Envoys">
       <File>Scripts/PracticeEnvoys.lua</File>
     </AddGameplayScripts>
+    <AddGameplayScripts id="BBGPractice_People" criteria="BBGPractice_GreatPeople">
+      <File>Scripts/PracticeGreatPeople.lua</File>
+    </AddGameplayScripts>
     <UpdateDatabase id="BBGPractice_SettlerModifiers" criteria="BBGPractice_Settlers">
       <Properties>
         <LoadOrder>300000000</LoadOrder>
@@ -149,6 +159,7 @@
     <File>Scripts/BBGPracticeWonderCurves.lua</File>
     <File>Scripts/PracticeWonders.lua</File>
     <File>Scripts/PracticeEnvoys.lua</File>
+    <File>Scripts/PracticeGreatPeople.lua</File>
     <File>Data/PracticeSettlers.sql</File>
     <File>Scripts/PracticeSettlers.lua</File>
     <File>Data/PracticeCityStates.sql</File>

@@ -1,6 +1,6 @@
 # BBG Practice
 
-Practice a multiplayer opening against the AI in Civilization VI. Race for wonders, plan for shorter eras and compete for city-states. Timing targets come from recorded multiplayer games.
+Practice a multiplayer opening against the AI in Civilization VI. Race for wonders and Great People, plan for shorter eras and compete for city-states. Timing targets come from recorded multiplayer games.
 
 ## Install
 
@@ -19,12 +19,13 @@ Use **Gathering Storm** and **Better Balanced Game (BBG)**. Choose **Online** sp
 | [Lobby size](docs/wonders.md) | Auto | Uses the largest team to set wonder timing. |
 | [Culture opposition](docs/culture.md) | Real lobby | Helps AI opponents keep up in culture. |
 | [AI teammate trade](docs/trade.md) | Real lobby | Adds gold and production to routes to allied AI capitals. |
+| [Great Person races](docs/great-people.md) | On | Helps opponents earn points and simulate district projects. |
 | [Envoy competition](docs/envoys.md) | Focused | Helps AI teams contest and defend city-states. |
 | [AI teammate settlers](docs/settlers.md) | Two cities | Helps teammates settle a second city, then blocks new Settler orders. |
 | [City-state protection](docs/protection.md) | On | Blocks direct AI declarations of war on city-states. |
 | [AI teammate Civil Service](docs/civil-service.md) | On | Shares Civil Service with AI teammates when you finish it. |
 
-Culture, trade and envoy bonuses require Online speed. Wonder deadlines use Online turn numbers at **every** speed. To disable all changes, set era timing to **Standard** and switch every other option with an **Off** choice to **Off**.
+Culture, trade, envoy and Great Person bonuses require Online speed. Wonder deadlines use Online turn numbers at **every** speed. To disable all changes, set era timing to **Standard** and switch every other option with an **Off** choice to **Off**.
 
 ## Compatibility
 
