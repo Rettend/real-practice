@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+  <Parameters>
+    <Row Key1="Ruleset" Key2="RULESET_EXPANSION_1" ParameterId="PracticeEras" Name="LOC_PRACTICE_ERAS" Description="LOC_PRACTICE_ERAS_DESC" Domain="PracticeErasDomain" Hash="0" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="PRACTICE_ERAS" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2050"/>
+    <Row Key1="Ruleset" Key2="RULESET_EXPANSION_2" ParameterId="PracticeEras" Name="LOC_PRACTICE_ERAS" Description="LOC_PRACTICE_ERAS_DESC" Domain="PracticeErasDomain" Hash="0" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="PRACTICE_ERAS" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2050"/>
+    <Row ParameterId="PracticeCulture" Name="LOC_PRACTICE_CV" Description="LOC_PRACTICE_CV_DESC" Domain="PracticeCultureDomain" Hash="0" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="PRACTICE_CV" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2051"/>
+    <Row ParameterId="PracticeTrade" Name="LOC_PRACTICE_TRADE" Description="LOC_PRACTICE_TRADE_DESC" Domain="PracticeTradeDomain" Hash="0" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="PRACTICE_TRADE" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2052"/>
+    <Row ParameterId="PracticeWonders" Name="LOC_PRACTICE_WONDERS" Description="LOC_PRACTICE_WONDERS_DESC" Domain="PracticeWondersDomain" Hash="0" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="PRACTICE_WONDERS" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2053"/>
+    <Row ParameterId="PracticeLobbySize" Name="LOC_PRACTICE_SIZE" Description="LOC_PRACTICE_SIZE_DESC" Domain="PracticeSizeDomain" Hash="0" DefaultValue="0" ConfigurationGroup="Game" ConfigurationId="PRACTICE_LOBBY_SIZE" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2054"/>
+    <Row ParameterId="PracticeEnvoys" Name="LOC_PRACTICE_ENVOYS" Description="LOC_PRACTICE_ENVOYS_DESC" Domain="PracticeEnvoysDomain" Hash="0" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="PRACTICE_ENVOYS" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2055"/>
+    <Row ParameterId="PracticeSettlers" Name="LOC_PRACTICE_SETTLERS" Description="LOC_PRACTICE_SETTLERS_DESC" Domain="PracticeSettlersDomain" Hash="0" DefaultValue="2" ConfigurationGroup="Game" ConfigurationId="PRACTICE_SETTLERS" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2056"/>
+    <Row Key1="Ruleset" Key2="RULESET_EXPANSION_2" ParameterId="PracticeCityStates" Name="LOC_PRACTICE_CITY_STATES" Description="LOC_PRACTICE_CITY_STATES_DESC" Domain="PracticeCityStatesDomain" Hash="0" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="PRACTICE_CITY_STATES" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2057"/>
+    <Row ParameterId="PracticeCivilService" Name="LOC_PRACTICE_CIVIL_SERVICE" Description="LOC_PRACTICE_CIVIL_SERVICE_DESC" Domain="PracticeCivilServiceDomain" Hash="0" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="PRACTICE_CIVIL_SERVICE" GroupId="AdvancedOptions" SupportsLANMultiplayer="1" SupportsInternetMultiplayer="1" SortIndex="2058"/>
+  </Parameters>
+  <DomainValues>
+    <Row Domain="PracticeErasDomain" Value="1" Name="LOC_PRACTICE_MULTIPLAYER" Description="LOC_PRACTICE_ERAS_DESC" SortIndex="10"/>
+    <Row Domain="PracticeErasDomain" Value="0" Name="LOC_PRACTICE_STANDARD" Description="LOC_PRACTICE_STANDARD_DESC" SortIndex="20"/>
+    <Row Domain="PracticeCultureDomain" Value="0" Name="LOC_PRACTICE_OFF" SortIndex="10"/>
+    <Row Domain="PracticeCultureDomain" Value="1" Name="LOC_PRACTICE_LOBBY" Description="LOC_PRACTICE_CV_DESC" SortIndex="20"/>
+    <Row Domain="PracticeCultureDomain" Value="2" Name="LOC_PRACTICE_RIVAL" Description="LOC_PRACTICE_RIVAL_DESC" SortIndex="30"/>
+    <Row Domain="PracticeTradeDomain" Value="0" Name="LOC_PRACTICE_OFF" SortIndex="10"/>
+    <Row Domain="PracticeTradeDomain" Value="1" Name="LOC_PRACTICE_LOBBY" Description="LOC_PRACTICE_TRADE_DESC" SortIndex="20"/>
+    <Row Domain="PracticeWondersDomain" Value="0" Name="LOC_PRACTICE_OFF" SortIndex="10"/>
+    <Row Domain="PracticeWondersDomain" Value="1" Name="LOC_PRACTICE_LOBBY" Description="LOC_PRACTICE_WONDERS_DESC" SortIndex="20"/>
+    <Row Domain="PracticeSizeDomain" Value="0" Name="LOC_PRACTICE_AUTO" Description="LOC_PRACTICE_SIZE_DESC" SortIndex="10"/>
+    <Row Domain="PracticeSizeDomain" Value="1" Name="1v1" SortIndex="20"/>
+    <Row Domain="PracticeSizeDomain" Value="2" Name="2v2" SortIndex="30"/>
+    <Row Domain="PracticeSizeDomain" Value="3" Name="3v3" SortIndex="40"/>
+    <Row Domain="PracticeSizeDomain" Value="4" Name="4v4+" SortIndex="50"/>
+    <Row Domain="PracticeEnvoysDomain" Value="0" Name="LOC_PRACTICE_OFF" SortIndex="10"/>
+    <Row Domain="PracticeEnvoysDomain" Value="1" Name="LOC_PRACTICE_FOCUSED" Description="LOC_PRACTICE_ENVOYS_DESC" SortIndex="20"/>
+    <Row Domain="PracticeSettlersDomain" Value="1" Name="LOC_PRACTICE_STARTING" Description="LOC_PRACTICE_STARTING_DESC" SortIndex="10"/>
+    <Row Domain="PracticeSettlersDomain" Value="2" Name="LOC_PRACTICE_TWO_CITIES" Description="LOC_PRACTICE_TWO_CITIES_DESC" SortIndex="20"/>
+    <Row Domain="PracticeSettlersDomain" Value="0" Name="LOC_PRACTICE_OFF" SortIndex="30"/>
+    <Row Domain="PracticeCityStatesDomain" Value="1" Name="LOC_PRACTICE_ON" Description="LOC_PRACTICE_CITY_STATES_DESC" SortIndex="10"/>
+    <Row Domain="PracticeCityStatesDomain" Value="0" Name="LOC_PRACTICE_OFF" SortIndex="20"/>
+    <Row Domain="PracticeCivilServiceDomain" Value="1" Name="LOC_PRACTICE_ON" Description="LOC_PRACTICE_CIVIL_SERVICE_DESC" SortIndex="10"/>
+    <Row Domain="PracticeCivilServiceDomain" Value="0" Name="LOC_PRACTICE_OFF" SortIndex="20"/>
+  </DomainValues>
+</GameInfo>

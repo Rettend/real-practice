@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_PRACTICE_ERAS" Language="en_US"><Text>Era timing</Text></Row>
+    <Row Tag="LOC_PRACTICE_ERAS_DESC" Language="en_US"><Text>Limit the length of the Classical through Industrial eras to match BBG multiplayer games.</Text></Row>
+    <Row Tag="LOC_PRACTICE_MULTIPLAYER" Language="en_US"><Text>Multiplayer</Text></Row>
+    <Row Tag="LOC_PRACTICE_STANDARD" Language="en_US"><Text>Standard</Text></Row>
+    <Row Tag="LOC_PRACTICE_STANDARD_DESC" Language="en_US"><Text>Use the usual era lengths for this game speed.</Text></Row>
+    <Row Tag="LOC_PRACTICE_OFF" Language="en_US"><Text>Off</Text></Row>
+    <Row Tag="LOC_PRACTICE_LOBBY" Language="en_US"><Text>Real lobby</Text></Row>
+    <Row Tag="LOC_PRACTICE_CV" Language="en_US"><Text>Culture opposition</Text></Row>
+    <Row Tag="LOC_PRACTICE_CV_DESC" Language="en_US"><Text>Raise AI opponents' culture to match the strongest opponent in a typical BBG game. Online speed only.</Text></Row>
+    <Row Tag="LOC_PRACTICE_RIVAL" Language="en_US"><Text>Culture rival</Text></Row>
+    <Row Tag="LOC_PRACTICE_RIVAL_DESC" Language="en_US"><Text>On turn 25, set the leading AI opponent's culture target to match a recorded culture victory. Other opponents use Real lobby. Tourism is unchanged.</Text></Row>
+    <Row Tag="LOC_PRACTICE_TRADE" Language="en_US"><Text>AI teammate trade</Text></Row>
+    <Row Tag="LOC_PRACTICE_TRADE_DESC" Language="en_US"><Text>Top up gold and production on international routes to AI teammates' capitals. Any foreign sender benefits. Requires Online speed and all humans on one team.</Text></Row>
+    <Row Tag="LOC_PRACTICE_WONDERS" Language="en_US"><Text>Wonder races</Text></Row>
+    <Row Tag="LOC_PRACTICE_WONDERS_DESC" Language="en_US"><Text>Let AI cities finish wonders on turns drawn from recorded multiplayer games at Online speed. You can still beat them to it.</Text></Row>
+    <Row Tag="LOC_PRACTICE_SIZE" Language="en_US"><Text>Lobby size</Text></Row>
+    <Row Tag="LOC_PRACTICE_SIZE_DESC" Language="en_US"><Text>Choose which multiplayer games set the pace for wonder races. Auto uses the largest team, or 1v1 in a free-for-all.</Text></Row>
+    <Row Tag="LOC_PRACTICE_AUTO" Language="en_US"><Text>Auto</Text></Row>
+    <Row Tag="LOC_PRACTICE_ENVOYS" Language="en_US"><Text>Envoy competition</Text></Row>
+    <Row Tag="LOC_PRACTICE_FOCUSED" Language="en_US"><Text>Focused</Text></Row>
+    <Row Tag="LOC_PRACTICE_ENVOYS_DESC" Language="en_US"><Text>Give each opposing AI team up to two extra envoys every five turns from turn 30 through 80. They challenge human teams that control more than two city-states per player. Online speed only.</Text></Row>
+    <Row Tag="LOC_PRACTICE_SETTLERS" Language="en_US"><Text>AI teammate settlers</Text></Row>
+    <Row Tag="LOC_PRACTICE_STARTING" Language="en_US"><Text>Starting only</Text></Row>
+    <Row Tag="LOC_PRACTICE_SETTLERS_DESC" Language="en_US"><Text>Limit Settler training and purchases by AI teammates. Opponents can still expand as usual.</Text></Row>
+    <Row Tag="LOC_PRACTICE_STARTING_DESC" Language="en_US"><Text>AI teammates of human players keep their starting Settlers but can't train or buy more.</Text></Row>
+    <Row Tag="LOC_PRACTICE_TWO_CITIES" Language="en_US"><Text>Two cities</Text></Row>
+    <Row Tag="LOC_PRACTICE_TWO_CITIES_DESC" Language="en_US"><Text>Help AI teammates found a second city near their capital. After that, they can't train or buy more Settlers.</Text></Row>
+    <Row Tag="LOC_PRACTICE_CITY_STATES" Language="en_US"><Text>City-state protection</Text></Row>
+    <Row Tag="LOC_PRACTICE_ON" Language="en_US"><Text>On</Text></Row>
+    <Row Tag="LOC_PRACTICE_CITY_STATES_DESC" Language="en_US"><Text>Prevent AI teammates and opponents from declaring war on city-states. Humans can still declare war, and city-states can still join their suzerain's wars.</Text></Row>
+    <Row Tag="LOC_PRACTICE_CIVIL_SERVICE" Language="en_US"><Text>AI teammate Civil Service</Text></Row>
+    <Row Tag="LOC_PRACTICE_CIVIL_SERVICE_DESC" Language="en_US"><Text>AI teammates unlock Civil Service as soon as a human on their team does, so you can propose an alliance that turn.</Text></Row>
+  </LocalizedText>
+</GameData>
