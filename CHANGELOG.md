@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Opposing teams now count their own envoys toward a changing target and can challenge your first city-state.
+
 ## Version 2
 
 - Added a load-order reference for Better Balanced Game 7.6.1 (beta).

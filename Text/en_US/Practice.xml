@@ -21,7 +21,7 @@
     <Row Tag="LOC_PRACTICE_AUTO" Language="en_US"><Text>Auto</Text></Row>
     <Row Tag="LOC_PRACTICE_ENVOYS" Language="en_US"><Text>Envoy competition</Text></Row>
     <Row Tag="LOC_PRACTICE_FOCUSED" Language="en_US"><Text>Focused</Text></Row>
-    <Row Tag="LOC_PRACTICE_ENVOYS_DESC" Language="en_US"><Text>Give each opposing AI team up to two extra envoys every five turns from turn 30 through 80. They challenge human teams that control more than two city-states per player. Online speed only.</Text></Row>
+    <Row Tag="LOC_PRACTICE_ENVOYS_DESC" Language="en_US"><Text>Help opposing AI teams challenge cheap suzerainties and defend their own. Their ordinary envoys count toward the target. Online speed only.</Text></Row>
     <Row Tag="LOC_PRACTICE_SETTLERS" Language="en_US"><Text>AI teammate settlers</Text></Row>
     <Row Tag="LOC_PRACTICE_STARTING" Language="en_US"><Text>Starting only</Text></Row>
     <Row Tag="LOC_PRACTICE_SETTLERS_DESC" Language="en_US"><Text>Limit Settler training and purchases by AI teammates. Opponents can still expand as usual.</Text></Row>

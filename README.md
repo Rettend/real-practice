@@ -19,7 +19,7 @@ Use **Gathering Storm** and **Better Balanced Game (BBG)**. Choose **Online** sp
 | [Lobby size](docs/wonders.md) | Auto | Uses the largest team to set wonder timing. |
 | [Culture opposition](docs/culture.md) | Real lobby | Helps AI opponents keep up in culture. |
 | [AI teammate trade](docs/trade.md) | Real lobby | Adds gold and production to routes to allied AI capitals. |
-| [Envoy competition](docs/envoys.md) | Focused | Gives opposing AI teams extra envoys. |
+| [Envoy competition](docs/envoys.md) | Focused | Helps AI teams contest and defend city-states. |
 | [AI teammate settlers](docs/settlers.md) | Two cities | Helps teammates settle a second city, then blocks new Settler orders. |
 | [City-state protection](docs/protection.md) | On | Blocks direct AI declarations of war on city-states. |
 | [AI teammate Civil Service](docs/civil-service.md) | On | Shares Civil Service with AI teammates when you finish it. |
