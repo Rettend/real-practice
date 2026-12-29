@@ -1,6 +1,6 @@
 if tonumber(GameConfiguration.GetValue("PRACTICE_PEOPLE") or 0) ~= 1 then return end
 
-local prefix = "[BBG Practice] Great People "
+local prefix = "[Real Practice] Great People "
 local speed = GameInfo.GameSpeeds[GameConfiguration.GetGameSpeedType()]
 if not speed or speed.GameSpeedType ~= "GAMESPEED_ONLINE" then
     print(prefix .. "disabled: requires Online speed.")

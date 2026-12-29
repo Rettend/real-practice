@@ -3,7 +3,7 @@ local modifier = "PRACTICE_NO_UNIT_SETTLER"
 local labels = {"starting only", "two cities"}
 if not labels[mode] then return end
 
-local prefix = "[BBG Practice] Settlers "
+local prefix = "[Real Practice] Settlers "
 local minRange = tonumber((GameInfo.GlobalParameters["CITY_MIN_RANGE"] or {Value = 3}).Value)
 local reach = math.max(6, minRange + 1)
 local preferredDistance, minimumDistance = 7, 5

@@ -1,7 +1,7 @@
 if tonumber(GameConfiguration.GetValue("PRACTICE_WONDERS")) ~= 1 then return end
-include("BBGPracticeWonderCurves")
+include("PracticeWonderCurves")
 
-local prefix = "[BBG Practice] Wonders "
+local prefix = "[Real Practice] Wonders "
 local modes = {"1v1", "2v2", "3v3", "4v4+"}
 local retries = 10
 
@@ -62,7 +62,7 @@ local function scheduleRaces(majors)
     local seed = tonumber(GameConfiguration.GetValue("GAME_SYNC_RANDOM_SEED")) or Game.GetRandomSeed()
     local startEra = GameInfo.Eras[GameConfiguration.GetStartEra()]
     local schedule, count = {}, 0
-    for key, curve in pairs(BBGPracticeWonderCurves[mode]) do
+    for key, curve in pairs(PracticeWonderCurves[mode]) do
         if available(GameInfo.Buildings[key], majors, startEra) then
             local turn = claimTurn(seed, key, curve)
             if turn then

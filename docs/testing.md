@@ -2,7 +2,7 @@
 
 Start a fresh Gathering Storm game with BBG, Online speed, an Ancient start and Prince difficulty. Put one human and an AI teammate against two AI opponents. Check the defaults in the [settings table](../README.md#advanced-options).
 
-On Windows, open `%LOCALAPPDATA%\Firaxis Games\Sid Meier's Civilization VI\Logs`. Check `Database.log` and `Modding.log` for failed actions and `Lua.log` for errors and `[BBG Practice]` entries. Remove personal information before sharing excerpts.
+On Windows, open `%LOCALAPPDATA%\Firaxis Games\Sid Meier's Civilization VI\Logs`. Check `Database.log` and `Modding.log` for failed actions and `Lua.log` for errors and `[Real Practice]` entries. Remove personal information before sharing excerpts.
 
 - **Era timing:** If Classical begins on turn 31, check that its latest end is turn 52. Repeat with Standard era timing for turn 61.
 - **Wonders:** Override lobby size to 4v4+ and use game seed 1. Save on turn 41 with an opponent able to finish the Colosseum. Check the turn 42 claim, the winning tile and the losing city's production credit. Reload and compare. Also try a game where no opponent has the unlocks and check the fallback placement.

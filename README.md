@@ -1,14 +1,14 @@
-# BBG Practice
+# Real Practice
 
-Practice a multiplayer opening against the AI in Civilization VI. Race for wonders and Great People, plan for shorter eras and compete for city-states. Timing targets come from recorded multiplayer games.
+Practice a multiplayer opening against the AI in Civilization VI with Better Balanced Game. Race for wonders and Great People, plan for shorter eras and compete for city-states. Timing targets come from recorded multiplayer games.
 
 ## Install
 
 Use **Gathering Storm** and **Better Balanced Game (BBG)**. Choose **Online** speed for all features. You can play alone.
 
-1. Close the game. If you have Practice Eras or an older BBG Practice, move its folder out of `Mods`. Both use the same mod ID, so keep only one copy.
-2. Extract the download into `Documents\My Games\Sid Meier's Civilization VI\Mods`. The folder directly inside `Mods` should contain `BBGPractice.modinfo` alongside `Config`, `Data`, `Scripts` and `Text`.
-3. Enable BBG and BBG Practice in **Additional Content → Mods**. Start a new game. In multiplayer, everyone needs the same mod versions and the host chooses the settings.
+1. Close the game. If you have an older copy named Practice Eras or BBG Practice, move its folder out of `Mods`. They share a mod ID, so keep only one.
+2. Extract the download into `Documents\My Games\Sid Meier's Civilization VI\Mods`. The folder directly inside `Mods` should contain `RealPractice.modinfo` alongside `Config`, `Data`, `Scripts` and `Text`.
+3. Enable BBG and Real Practice in **Additional Content → Mods**. Start a new game. In multiplayer, everyone needs the same mod versions and the host chooses the settings.
 
 ## Advanced Options
 
@@ -29,7 +29,7 @@ Culture, trade, envoy and Great Person bonuses require Online speed. Wonder dead
 
 ## Compatibility
 
-Played on BBG 7.5.1. The database changes also load with the BBG 7.6.1 beta, but the mod hasn't been played on that version yet. Multiplayer with several human players is untested. Mods that change era lengths, wonder placement or trade yields may affect the results.
+Played on BBG 7.5.1 and the BBG 7.6.1 beta. This is a separate mod, not made by the BBG team. Multiplayer with several human players is untested. Mods that change era lengths, wonder placement or trade yields may affect the results.
 
 ## Report a bug
 

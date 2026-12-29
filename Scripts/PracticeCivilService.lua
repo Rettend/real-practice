@@ -10,7 +10,7 @@ local function share(majors, teams)
             local culture = player:GetCulture()
             if not culture:HasCivic(civic.Index) then
                 culture:SetCivic(civic.Index, true)
-                print("[BBG Practice] Civil Service for p" .. id)
+                print("[Real Practice] Civil Service for p" .. id)
             end
         end
     end

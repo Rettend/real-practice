@@ -4,7 +4,7 @@ if cultureMode == 0 and not trade then return end
 
 local speed = GameInfo.GameSpeeds[GameConfiguration.GetGameSpeedType()]
 if not speed or speed.GameSpeedType ~= "GAMESPEED_ONLINE" then
-    print("[BBG Practice] Culture opposition and AI teammate trade require Online speed. Both disabled.")
+    print("[Real Practice] Culture opposition and AI teammate trade require Online speed. Both disabled.")
     return
 end
 
@@ -84,7 +84,7 @@ local function updateCulture(turn, majors, opponents, levels)
         return a.total > b.total
     end)
 
-    local prefix = "[BBG Practice] Culture T" .. turn
+    local prefix = "[Real Practice] Culture T" .. turn
     if turn < 25 then
         local first = ranking[1]
         print(prefix .. (first and string.format(" opening p%d %.1f +0%%", first.id, first.total) or " no opponent"))
@@ -169,7 +169,7 @@ local function updateTrade(turn, allies, levels)
             state[#state + 1] = string.format("p%d@%d %g/%g +%g/+%g", id, index, g, p, extraG, extraP)
         end
     end
-    print(string.format("[BBG Practice] Trade T%d G/P=%d/%d %s", turn, gold, production,
+    print(string.format("[Real Practice] Trade T%d G/P=%d/%d %s", turn, gold, production,
         #state > 0 and table.concat(state, " ") or "no eligible capital"))
 end
 

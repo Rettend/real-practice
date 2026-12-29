@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="b8684842-4534-4301-9c7c-6aa7d082ff0f" version="2">
+<Mod id="b8684842-4534-4301-9c7c-6aa7d082ff0f" version="3">
   <Properties>
-    <Name>BBG Practice</Name>
-    <Teaser>Practice multiplayer era timing and wonder races against AI opponents.</Teaser>
+    <Name>Real Practice</Name>
+    <Teaser>Make AI games in BBG feel more like a real multiplayer lobby.</Teaser>
     <Description>Choose how quickly eras pass, when AI cities compete for wonders and how far AI teammates expand. On Online speed, you can also adjust culture, trade, envoy competition and Great Person races. Open Advanced Options to change the settings.</Description>
     <Authors>Rettend</Authors>
     <CompatibleVersions>2.0</CompatibleVersions>
@@ -18,7 +18,7 @@
   </References>
 
   <ActionCriteria>
-    <Criteria id="BBGPractice_CappedEras">
+    <Criteria id="RealPractice_CappedEras">
       <RuleSetInUse>RULESET_EXPANSION_1,RULESET_EXPANSION_2</RuleSetInUse>
       <ConfigurationValueMatches>
         <Group>Game</Group>
@@ -26,7 +26,7 @@
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
-    <Criteria id="BBGPractice_AI" any="1">
+    <Criteria id="RealPractice_AI" any="1">
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>PRACTICE_CV</ConfigurationId>
@@ -43,28 +43,28 @@
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
-    <Criteria id="BBGPractice_Wonders">
+    <Criteria id="RealPractice_Wonders">
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>PRACTICE_WONDERS</ConfigurationId>
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
-    <Criteria id="BBGPractice_Envoys">
+    <Criteria id="RealPractice_Envoys">
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>PRACTICE_ENVOYS</ConfigurationId>
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
-    <Criteria id="BBGPractice_GreatPeople">
+    <Criteria id="RealPractice_GreatPeople">
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>PRACTICE_PEOPLE</ConfigurationId>
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
-    <Criteria id="BBGPractice_Settlers" any="1">
+    <Criteria id="RealPractice_Settlers" any="1">
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>PRACTICE_SETTLERS</ConfigurationId>
@@ -76,7 +76,7 @@
         <Value>2</Value>
       </ConfigurationValueMatches>
     </Criteria>
-    <Criteria id="BBGPractice_CityStates">
+    <Criteria id="RealPractice_CityStates">
       <RuleSetInUse>RULESET_EXPANSION_2</RuleSetInUse>
       <ConfigurationValueMatches>
         <Group>Game</Group>
@@ -84,7 +84,7 @@
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
-    <Criteria id="BBGPractice_CivilService">
+    <Criteria id="RealPractice_CivilService">
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>PRACTICE_CIVIL_SERVICE</ConfigurationId>
@@ -94,58 +94,58 @@
   </ActionCriteria>
 
   <FrontEndActions>
-    <UpdateDatabase id="BBGPractice_Config">
+    <UpdateDatabase id="RealPractice_Config">
       <File>Config/Practice.xml</File>
     </UpdateDatabase>
-    <UpdateText id="BBGPractice_Text">
+    <UpdateText id="RealPractice_Text">
       <File>Text/en_US/Practice.xml</File>
     </UpdateText>
   </FrontEndActions>
 
   <InGameActions>
-    <UpdateDatabase id="PracticeEras_Data" criteria="BBGPractice_CappedEras">
+    <UpdateDatabase id="PracticeEras_Data" criteria="RealPractice_CappedEras">
       <Properties>
         <LoadOrder>300000000</LoadOrder>
       </Properties>
       <File>Data/PracticeEras.sql</File>
     </UpdateDatabase>
-    <UpdateDatabase id="BBGPractice_Modifiers" criteria="BBGPractice_AI">
+    <UpdateDatabase id="RealPractice_Modifiers" criteria="RealPractice_AI">
       <Properties>
         <LoadOrder>300000000</LoadOrder>
       </Properties>
       <File>Data/PracticeAI.sql</File>
     </UpdateDatabase>
-    <AddGameplayScripts id="BBGPractice_Controller" criteria="BBGPractice_AI">
+    <AddGameplayScripts id="RealPractice_Controller" criteria="RealPractice_AI">
       <File>Scripts/Practice.lua</File>
     </AddGameplayScripts>
-    <ImportFiles id="BBGPractice_Curves" criteria="BBGPractice_Wonders">
-      <File>Scripts/BBGPracticeWonderCurves.lua</File>
+    <ImportFiles id="RealPractice_Curves" criteria="RealPractice_Wonders">
+      <File>Scripts/PracticeWonderCurves.lua</File>
     </ImportFiles>
-    <AddGameplayScripts id="BBGPractice_Races" criteria="BBGPractice_Wonders">
+    <AddGameplayScripts id="RealPractice_Races" criteria="RealPractice_Wonders">
       <File>Scripts/PracticeWonders.lua</File>
     </AddGameplayScripts>
-    <AddGameplayScripts id="BBGPractice_Competition" criteria="BBGPractice_Envoys">
+    <AddGameplayScripts id="RealPractice_Competition" criteria="RealPractice_Envoys">
       <File>Scripts/PracticeEnvoys.lua</File>
     </AddGameplayScripts>
-    <AddGameplayScripts id="BBGPractice_People" criteria="BBGPractice_GreatPeople">
+    <AddGameplayScripts id="RealPractice_People" criteria="RealPractice_GreatPeople">
       <File>Scripts/PracticeGreatPeople.lua</File>
     </AddGameplayScripts>
-    <UpdateDatabase id="BBGPractice_SettlerModifiers" criteria="BBGPractice_Settlers">
+    <UpdateDatabase id="RealPractice_SettlerModifiers" criteria="RealPractice_Settlers">
       <Properties>
         <LoadOrder>300000000</LoadOrder>
       </Properties>
       <File>Data/PracticeSettlers.sql</File>
     </UpdateDatabase>
-    <AddGameplayScripts id="BBGPractice_Settlers" criteria="BBGPractice_Settlers">
+    <AddGameplayScripts id="RealPractice_Settlers" criteria="RealPractice_Settlers">
       <File>Scripts/PracticeSettlers.lua</File>
     </AddGameplayScripts>
-    <UpdateDatabase id="BBGPractice_CityStateWars" criteria="BBGPractice_CityStates">
+    <UpdateDatabase id="RealPractice_CityStateWars" criteria="RealPractice_CityStates">
       <Properties>
         <LoadOrder>300000000</LoadOrder>
       </Properties>
       <File>Data/PracticeCityStates.sql</File>
     </UpdateDatabase>
-    <AddGameplayScripts id="BBGPractice_CivilService" criteria="BBGPractice_CivilService">
+    <AddGameplayScripts id="RealPractice_CivilService" criteria="RealPractice_CivilService">
       <File>Scripts/PracticeCivilService.lua</File>
     </AddGameplayScripts>
   </InGameActions>
@@ -156,7 +156,7 @@
     <File>Data/PracticeEras.sql</File>
     <File>Data/PracticeAI.sql</File>
     <File>Scripts/Practice.lua</File>
-    <File>Scripts/BBGPracticeWonderCurves.lua</File>
+    <File>Scripts/PracticeWonderCurves.lua</File>
     <File>Scripts/PracticeWonders.lua</File>
     <File>Scripts/PracticeEnvoys.lua</File>
     <File>Scripts/PracticeGreatPeople.lua</File>
