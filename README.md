@@ -6,9 +6,15 @@ Practice a multiplayer opening against the AI in Civilization VI with Better Bal
 
 Use **Gathering Storm** and **Better Balanced Game (BBG)**. Choose **Online** speed for all features. You can play alone.
 
+1. Subscribe to [Real Practice on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865474847) and to BBG.
+2. Enable both in **Additional Content → Mods**.
+3. Start a new game. In multiplayer, everyone needs the same mod versions and the host chooses the settings.
+
+### Install without Steam
+
 1. Close the game. If you have an older copy named Practice Eras or BBG Practice, move its folder out of `Mods`. They share a mod ID, so keep only one.
-2. Extract the download into `Documents\My Games\Sid Meier's Civilization VI\Mods`. The folder directly inside `Mods` should contain `RealPractice.modinfo` alongside `Config`, `Data`, `Scripts` and `Text`.
-3. Enable BBG and Real Practice in **Additional Content → Mods**. Start a new game. In multiplayer, everyone needs the same mod versions and the host chooses the settings.
+2. Extract the download from GitHub into `Documents\My Games\Sid Meier's Civilization VI\Mods`. The folder directly inside `Mods` should contain `RealPractice.modinfo` alongside `Config`, `Data`, `Scripts` and `Text`.
+3. Enable BBG and Real Practice as above. Don't subscribe on Steam as well.
 
 ## Advanced Options
 
